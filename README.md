@@ -1,5 +1,7 @@
 # ESP8266 Smart Home Automation
+## Project Setup
 
+![ESP8266 Smart Home Automation](home-automation-setup.jpg)
 ## Project Overview
 This project is a Smart Home Automation System developed using ESP8266 NodeMCU, Blynk IoT and Google Assistant.
 
